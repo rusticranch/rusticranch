@@ -2,6 +2,12 @@
 
 This repo is the public website for **Rustic Ranch**, an event venue in a converted almond huller surrounded by almond orchards in Stanislaus County, California. It's served by GitHub Pages from the `main` branch root, with a custom domain set in `CNAME`.
 
+## Current state (Nov 29, 2026)
+- The live home page `index.html` is a temporary "Full site coming soon" page (one photo, `hero.jpg`).
+- The full website is in `full-site.html`. It can be previewed at https://rusticranchvenue.com/full-site.html.
+- To launch: finish the launch checklist below in `full-site.html`, then replace `index.html` with it (delete the coming-soon `index.html`, rename `full-site.html` to `index.html`).
+- Everywhere this file says `index.html` for the full site, read `full-site.html` until launch.
+
 ## How the site is built
 - One self-contained page: `index.html` (inline CSS and JS, Google Fonts only). Photos sit beside it as .jpg files and are referenced by relative path.
 - Sections, in order: hero, stats strip, The Venue, The Bar, Events, Bloom Season, Gallery, Packages, Planner, Testimonials, FAQ, Inquire (quote form), footer.
