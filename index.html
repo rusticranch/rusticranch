@@ -508,7 +508,7 @@ form small{grid-column:1/-1;font-size:13px;color:#8b7a66;text-align:center}
       <div class="eyebrow">Kind Words</div>
       <h2>Celebrated with us? Share your story.</h2>
       <p class="lede" style="margin-top:18px">If you've hosted a wedding, quinceañera, party or work event at Rustic Ranch, we'd love to hear how it went. Send us a few lines, and with your OK we may share it here.</p>
-      <p style="margin-top:22px"><a class="btn btn-gold" href="mailto:bookrusticranch@gmail.com?subject=My%20Rustic%20Ranch%20story">Share Your Story</a></p>
+      <p style="margin-top:22px"><a class="btn btn-gold" href="mailto:info@rusticranchvenue.com?subject=My%20Rustic%20Ranch%20story">Share Your Story</a></p>
     </div>
   </div>
 </section>
@@ -541,7 +541,7 @@ form small{grid-column:1/-1;font-size:13px;color:#8b7a66;text-align:center}
       <h2>Tell us what you're planning.</h2>
       <p style="margin-top:18px;font-size:19px">Send a few details and we'll reply with availability, a custom quote and times to tour the ranch.</p>
       <ul class="contact">
-        <li><b>Email</b><a href="mailto:bookrusticranch@gmail.com" style="color:inherit">bookrusticranch@gmail.com</a></li>
+        <li><b>Email</b><a href="mailto:info@rusticranchvenue.com" style="color:inherit">info@rusticranchvenue.com</a></li>
         <li><b>Planners</b><span>Melissa Martinez · Delana Jimenez</span></li>
         <li><b>Find us</b><span>Hughson, CA 95326 · Stanislaus County</span></li>
       </ul>
@@ -558,7 +558,7 @@ form small{grid-column:1/-1;font-size:13px;color:#8b7a66;text-align:center}
       <label class="full">Tell us about it<textarea placeholder="What are you celebrating? Anything we should know?"></textarea></label>
       <label class="full" style="flex-direction:row;align-items:center;gap:10px;text-transform:none;letter-spacing:0;font-weight:500;font-size:15px"><input type="checkbox" style="width:auto"> I'd like to talk with the event coordinator</label>
       <button class="btn btn-gold" type="submit">Send My Request</button>
-      <div class="sent">Your email app should open with your request ready to send. If it doesn't, email us at bookrusticranch@gmail.com.</div>
+      <div class="sent">Your email app should open with your request ready to send. If it doesn't, email us at info@rusticranchvenue.com.</div>
       <small>We reply within one business day.</small>
     </form>
   </div>
@@ -605,7 +605,7 @@ form small{grid-column:1/-1;font-size:13px;color:#8b7a66;text-align:center}
 function sendQuote(e){e.preventDefault();var f=e.target,q=function(s){return f.querySelectorAll(s)};
 var t=q('input[type=text]')[0].value,p=q('input[type=tel]')[0].value,m=q('input[type=email]')[0].value,sel=q('select'),d=q('input[type=date]')[0].value,n=q('textarea')[0].value,c=q('input[type=checkbox]')[0].checked;
 var body='Name: '+t+'\nPhone: '+p+'\nEmail: '+m+'\nEvent type: '+sel[0].value+'\nGuest count: '+sel[1].value+'\nPreferred date: '+(d||'not set')+'\nFlexible: '+sel[2].value+'\nWants to talk with a coordinator: '+(c?'Yes':'No')+'\n\n'+n;
-location.href='mailto:bookrusticranch@gmail.com?subject='+encodeURIComponent('Quote request: '+sel[0].value+(d?' on '+d:''))+'&body='+encodeURIComponent(body);
+location.href='mailto:info@rusticranchvenue.com?subject='+encodeURIComponent('Quote request: '+sel[0].value+(d?' on '+d:''))+'&body='+encodeURIComponent(body);
 f.querySelector('.sent').style.display='block';return false;}
 </script>
 </body>
