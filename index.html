@@ -65,9 +65,9 @@ section{padding:clamp(64px,9vw,120px) 0}
 
 /* hero */
 .hero{position:relative;min-height:min(92vh,900px);display:flex;align-items:flex-end;color:var(--cream);padding:0;overflow:hidden;background:var(--night)}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:drift 26s ease-in-out infinite alternate}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:brightness(1.18) contrast(1.04);animation:drift 26s ease-in-out infinite alternate}
 @keyframes drift{from{transform:scale(1.03)}to{transform:scale(1.12) translateY(-1.5%)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,16,11,.78) 0%,rgba(21,16,11,.45) 45%,rgba(21,16,11,0) 75%),linear-gradient(180deg,rgba(21,16,11,.4) 0%,rgba(21,16,11,.15) 35%,rgba(21,16,11,.85) 80%,var(--night) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(21,16,11,.55) 0%,rgba(21,16,11,.22) 45%,rgba(21,16,11,0) 70%),linear-gradient(180deg,rgba(21,16,11,.15) 0%,rgba(21,16,11,0) 30%,rgba(21,16,11,.45) 78%,var(--night) 100%)}
 .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(48px,8vw,96px);padding-top:120px}
 .hero .eyebrow{color:var(--glow)}
 .hero h1{color:var(--cream);font-size:clamp(46px,9vw,112px);font-weight:600;max-width:12ch;text-shadow:0 2px 30px rgba(0,0,0,.5)}
